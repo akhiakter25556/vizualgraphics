@@ -1,17 +1,27 @@
 // Site configuration constants
+import { ASSETS } from "./assets";
+
 export const SITE_CONFIG = {
   name: "Visual Graphics",
   description: "Professional visual graphics and design solutions",
-  url: "https://vizualgraphics.com",
+  url: "https://yourdomain.com",
   ogImage: "/images/og-image.jpg",
-  phone: "+880 1234-567890",
-  email: "info@vizualgraphics.com",
-  address: "Dhaka, Bangladesh",
+  phone: "+1 (555) 123-4567",
+  phoneRaw: "15551234567",
+  email: "hello@yourdomain.com",
+  supportEmail: "support@yourthemedomain.com",
+  supportResponseTime: "24–48 business hours (Mon–Fri)",
+  address: "123 Creative Street, Suite 100, New York, NY 10001",
+  officeHours: {
+    weekdays: "Monday – Friday: 9:00 AM – 6:00 PM (EST)",
+    saturday: "Saturday: 10:00 AM – 4:00 PM (EST)",
+    sunday: "Sunday: Closed",
+  },
   links: {
-    facebook: "https://facebook.com/vizualgraphics",
-    instagram: "https://instagram.com/vizualgraphics",
-    linkedin: "https://linkedin.com/company/vizualgraphics",
-    whatsapp: "https://wa.me/8801234567890",
+    facebook: "https://facebook.com/yourpage",
+    instagram: "https://instagram.com/yourpage",
+    linkedin: "https://linkedin.com/company/yourpage",
+    whatsapp: "https://wa.me/15551234567",
   },
 } as const;
 
@@ -39,7 +49,7 @@ export const NAV_ITEMS = [
           {
             href: "/services/clipping-path", 
             label: "Clipping Path",
-            icon: "�",
+            icon: "📐",
             description: "Precise clipping path services"
           },
           {
@@ -240,24 +250,24 @@ export const PORTFOLIO = [
     id: 1,
     title: "Professional Product Background Removal",
     category: "background-remove",
-    image: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
+    image: "ASSETS.portfolio.p1",
+    beforeImage: "ASSETS.portfolio.p1",
     description: "Professional background removal for e-commerce products with clean white background"
   },
   {
     id: 2,
     title: "E-commerce Product Enhancement",
     category: "background-remove", 
-    image: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
+    image: "ASSETS.portfolio.p2",
+    beforeImage: "ASSETS.portfolio.p2",
     description: "Clean background removal for fashion photography and model portraits"
   },
   {
     id: 3,
     title: "Premium Product Photography",
     category: "background-remove",
-    image: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
+    image: "ASSETS.portfolio.p3",
+    beforeImage: "ASSETS.portfolio.p3",
     description: "Precise background removal for jewelry and luxury products"
   },
 
@@ -266,24 +276,24 @@ export const PORTFOLIO = [
     id: 4,
     title: "Complex Clipping Path Service",
     category: "clipping-path",
-    image: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
+    image: "ASSETS.portfolio.p4",
+    beforeImage: "ASSETS.portfolio.p4",
     description: "Advanced clipping path for products with complex details and curves"
   },
   {
     id: 5,
     title: "Professional Photo Editing",
     category: "clipping-path",
-    image: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
+    image: "ASSETS.portfolio.p5",
+    beforeImage: "ASSETS.portfolio.p5",
     description: "Multiple clipping paths for detailed product editing and compositing"
   },
   {
     id: 6,
     title: "High-End Retouching",
     category: "clipping-path",
-    image: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
+    image: "ASSETS.portfolio.p6",
+    beforeImage: "ASSETS.portfolio.p6",
     description: "Professional retouching with precise clipping path techniques"
   },
 
@@ -292,24 +302,24 @@ export const PORTFOLIO = [
     id: 7,
     title: "Portrait Color Correction",
     category: "color-correction",
-    image: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
+    image: "ASSETS.portfolio.p1",
+    beforeImage: "ASSETS.portfolio.p1",
     description: "Professional color correction and white balance adjustment for portrait photography"
   },
   {
     id: 8,
     title: "Product Color Enhancement",
     category: "color-correction",
-    image: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
+    image: "ASSETS.portfolio.p2",
+    beforeImage: "ASSETS.portfolio.p2",
     description: "Color enhancement and white balance correction for product photography"
   },
   {
     id: 9,
     title: "Fashion Color Grading",
     category: "color-correction",
-    image: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
+    image: "ASSETS.portfolio.p3",
+    beforeImage: "ASSETS.portfolio.p3",
     description: "Professional color grading and tone adjustment for fashion photography"
   },
 
@@ -318,24 +328,24 @@ export const PORTFOLIO = [
     id: 10,
     title: "E-commerce Product Retouch",
     category: "ecommerce-retouch",
-    image: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
+    image: "ASSETS.portfolio.p4",
+    beforeImage: "ASSETS.portfolio.p4",
     description: "Complete e-commerce product retouching for online stores and marketplaces"
   },
   {
     id: 11,
     title: "Online Store Image Enhancement",
     category: "ecommerce-retouch",
-    image: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
+    image: "ASSETS.portfolio.p5",
+    beforeImage: "ASSETS.portfolio.p5",
     description: "Professional image enhancement and optimization for online retail"
   },
   {
     id: 12,
     title: "Marketplace Product Editing",
     category: "ecommerce-retouch",
-    image: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
+    image: "ASSETS.portfolio.p6",
+    beforeImage: "ASSETS.portfolio.p6",
     description: "Marketplace-ready product image editing and quality enhancement"
   },
 
@@ -344,24 +354,24 @@ export const PORTFOLIO = [
     id: 13,
     title: "Ghost Mannequin Effect",
     category: "ghost-mannequin",
-    image: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
+    image: "ASSETS.portfolio.p1",
+    beforeImage: "ASSETS.portfolio.p1",
     description: "Professional ghost mannequin effect for clothing and apparel photography"
   },
   {
     id: 14,
     title: "Invisible Mannequin Service",
     category: "ghost-mannequin",
-    image: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
+    image: "ASSETS.portfolio.p2",
+    beforeImage: "ASSETS.portfolio.p2",
     description: "Invisible mannequin effect for fashion products and clothing items"
   },
   {
     id: 15,
     title: "Apparel Ghost Effect",
     category: "ghost-mannequin",
-    image: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
+    image: "ASSETS.portfolio.p3",
+    beforeImage: "ASSETS.portfolio.p3",
     description: "Ghost mannequin effect for apparel photography and fashion shoots"
   },
 
@@ -370,24 +380,24 @@ export const PORTFOLIO = [
     id: 16,
     title: "High-End Beauty Retouching",
     category: "editorial-retouching",
-    image: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/VDQsIJEYmkSDkQ304pHb6fcZXn0Cy2BvGaq12awQ.png",
+    image: "ASSETS.portfolio.p4",
+    beforeImage: "ASSETS.portfolio.p4",
     description: "Professional beauty retouching for editorial and high-end fashion photography"
   },
   {
     id: 17,
     title: "Fashion Editorial Retouch",
     category: "editorial-retouching",
-    image: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/HnF0J7MpkRAfv5m9QPob0EElqh9onbFb5jcns6Aq.jpg",
+    image: "ASSETS.portfolio.p5",
+    beforeImage: "ASSETS.portfolio.p5",
     description: "High-end fashion editorial retouching with professional skin enhancement and color grading"
   },
   {
     id: 18,
     title: "Magazine Quality Retouching",
     category: "editorial-retouching",
-    image: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
-    beforeImage: "https://vizualgraphics.com/storage/portfolios/qfXAIkCK00pZsUa3K1DWnqdhcnlroixu9LZ2ci4C.png",
+    image: "ASSETS.portfolio.p6",
+    beforeImage: "ASSETS.portfolio.p6",
     description: "Magazine-quality professional retouching and photo enhancement"
   },
 
@@ -396,21 +406,21 @@ export const PORTFOLIO = [
     id: 19,
     title: "Corporate Video Editing",
     category: "video-editing",
-    image: "https://vizualgraphics.com/storage/portfolios/Inf0bvIe5EZDtsYZP0fQ6GDtgM6cyO0SAYBRHaZ7.png",
+    image: "ASSETS.portfolio.p1",
     description: "Professional corporate video editing, color grading and post-production services"
   },
   {
     id: 20,
     title: "Social Media Video Content",
     category: "video-editing",
-    image: "https://vizualgraphics.com/storage/portfolios/qQsX9fhmM2A2H6swHFeBOLts3fhTA3Fm3iLWan8D.png",
+    image: "ASSETS.portfolio.p2",
     description: "Engaging social media video content creation and editing for all platforms"
   },
   {
     id: 21,
     title: "Product Video Production",
     category: "video-editing",
-    image: "https://vizualgraphics.com/storage/portfolios/Exs9K53P32syp9rqBagbkqcq2NOIP3J6zjxjMGfR.png",
+    image: "ASSETS.portfolio.p3",
     description: "Professional product video editing, motion graphics and visual effects"
   }
 ] as const;

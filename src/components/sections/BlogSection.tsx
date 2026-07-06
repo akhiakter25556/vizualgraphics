@@ -15,7 +15,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "July 13, 2025",
     readTime: "8 min read",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "July 5, 2025",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 3,
@@ -37,7 +37,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "June 18, 2025",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   // ── Retouching ──
   {
@@ -49,7 +49,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "June 28, 2025",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 5,
@@ -60,7 +60,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "June 14, 2025",
     readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 6,
@@ -71,7 +71,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "May 30, 2025",
     readTime: "9 min read",
-    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   // ── Background Removal ──
   {
@@ -83,7 +83,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "June 10, 2025",
     readTime: "10 min read",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 8,
@@ -94,7 +94,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "May 25, 2025",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 9,
@@ -105,7 +105,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "May 10, 2025",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   // ── Video Editing ──
   {
@@ -117,7 +117,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "May 22, 2025",
     readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 11,
@@ -128,7 +128,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "May 8, 2025",
     readTime: "8 min read",
-    image: "https://images.unsplash.com/photo-1535016120720-40c646be5580?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
   {
     id: 12,
@@ -139,7 +139,7 @@ const blogs = [
     author: "VizualGraphics",
     date: "April 20, 2025",
     readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80",
+    image: "/images/hero-bg.jpg",
   },
 ];
 

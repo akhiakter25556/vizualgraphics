@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { sendEmail } from "@/lib/emailjs";
+import { SITE_CONFIG } from "@/lib/constants";
+import { ASSETS } from "@/lib/assets";
 
 const ContactPage = () => {
     const [formData, setFormData] = useState({
@@ -87,7 +88,7 @@ const ContactPage = () => {
         <div className="w-full min-h-screen bg-white text-slate-900 font-sans">
             <Header />
             
-            <section className="relative text-center py-24 bg-[url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80')] bg-cover bg-center mt-16">
+            <section className="relative text-center py-24 bg-cover bg-center mt-16" style={{ backgroundImage: `url('${ASSETS.demo.contact}')` }}>
                 <div className="absolute inset-0 bg-black/60" />
                 <div className="relative z-10 max-w-6xl mx-auto px-6">
                     <motion.h1 
@@ -176,7 +177,7 @@ const ContactPage = () => {
                                 <form onSubmit={handleSubmit} className="space-y-4">
                                     {submitStatus === "success" && (
                                         <div className="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4">
-                                            Thank you! Your message has been sent successfully. We'll get back to you soon.
+                                            Thank you! Your message has been sent successfully. We&apos;ll get back to you soon.
                                         </div>
                                     )}
                                     {submitStatus === "error" && (
@@ -243,18 +244,18 @@ const ContactPage = () => {
 
                             <div className="rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-slate-50 via-slate-100 to-white border border-gray-100">
                                 <img
-                                    src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80"
+                                    src={ASSETS.demo.contact}
                                     alt="Contact Illustration"
                                     className="w-full h-[420px] object-cover"
                                 />
                                 <div className="p-8">
                                     <h3 className="text-2xl font-black mb-4">Get in Touch</h3>
                                     <p className="text-slate-700 leading-relaxed mb-4">
-                                        Ready to transform your visual content? Let's discuss your project requirements and create something amazing together.
+                                        Ready to transform your visual content? Let&apos;s discuss your project requirements and create something amazing together.
                                     </p>
                                     <div className="space-y-2">
-                                        <p className="text-slate-600">📧 info@vizualgraphics.com</p>
-                                        <p className="text-slate-600">📞 +8801799586088</p>
+                                        <p className="text-slate-600">📧 {SITE_CONFIG.email}</p>
+                                        <p className="text-slate-600">📞 {SITE_CONFIG.phone}</p>
                                         <p className="text-slate-600">⏰ Mon-Fri: 9AM-6PM (GMT+6)</p>
                                     </div>
                                 </div>
@@ -274,21 +275,21 @@ const ContactPage = () => {
                                 <div className="grid md:grid-cols-2 gap-6 mb-8">
                                     <div className="bg-gray-50 rounded-2xl p-6">
                                         <h3 className="text-xl font-bold mb-3">Bangladesh Office</h3>
-                                        <p className="text-2xl font-black text-yellow-600 mb-2">+8801799586088</p>
+                                        <p className="text-2xl font-black text-yellow-600 mb-2">{SITE_CONFIG.phone}</p>
                                         <p className="text-sm text-slate-600">Available: Mon-Fri, 9AM-6PM (GMT+6)</p>
                                     </div>
                                     <div className="bg-gray-50 rounded-2xl p-6">
                                         <h3 className="text-xl font-bold mb-3">WhatsApp</h3>
-                                        <p className="text-2xl font-black text-green-600 mb-2">+8801799586088</p>
+                                        <p className="text-2xl font-black text-green-600 mb-2">{SITE_CONFIG.phone}</p>
                                         <p className="text-sm text-slate-600">Quick responses, 24/7 availability</p>
                                     </div>
                                 </div>
                                 
                                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                                    <a href="tel:+8801799586088" className="bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-8 py-3 rounded-xl transition">
+                                    <a href={`tel:+${SITE_CONFIG.phoneRaw}`} className="bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-8 py-3 rounded-xl transition">
                                         📞 Call Now
                                     </a>
-                                    <a href="https://wa.me/8801799586088" className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-3 rounded-xl transition">
+                                    <a href={SITE_CONFIG.links.whatsapp} className="bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-3 rounded-xl transition">
                                         💬 WhatsApp
                                     </a>
                                 </div>
@@ -307,7 +308,7 @@ const ContactPage = () => {
                                 
                                 <div className="bg-gray-50 rounded-2xl p-8 mb-8">
                                     <h3 className="text-2xl font-bold mb-4">Primary Email</h3>
-                                    <p className="text-3xl font-black text-blue-600 mb-4">info@vizualgraphics.com</p>
+                                    <p className="text-3xl font-black text-blue-600 mb-4">{SITE_CONFIG.email}</p>
                                     <p className="text-slate-600 mb-6">We typically respond within 2-4 hours during business hours</p>
                                     
                                     <div className="grid md:grid-cols-3 gap-4 text-sm">
@@ -326,7 +327,7 @@ const ContactPage = () => {
                                     </div>
                                 </div>
                                 
-                                <a href="mailto:info@vizualgraphics.com" className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-3 rounded-xl transition">
+                                <a href={`mailto:${SITE_CONFIG.email}`} className="bg-blue-500 hover:bg-blue-600 text-white font-bold px-8 py-3 rounded-xl transition">
                                     📧 Send Email
                                 </a>
                             </div>
@@ -345,28 +346,26 @@ const ContactPage = () => {
                                         <div>
                                             <h3 className="text-xl font-bold mb-2">Bangladesh Office</h3>
                                             <p className="text-slate-700 leading-relaxed">
-                                                Zamirun nessa palace, House-86/1, Road-1, North Adabor,
-                                                <br />
-                                                Adabor, Dhaka-1207, Bangladesh
+                                                {SITE_CONFIG.address}
                                             </p>
                                         </div>
                                         <div>
                                             <h4 className="font-bold text-slate-900">Office Hours</h4>
-                                            <p className="text-slate-600">Monday - Friday: 9:00 AM - 6:00 PM (GMT+6)</p>
-                                            <p className="text-slate-600">Saturday: 10:00 AM - 4:00 PM (GMT+6)</p>
-                                            <p className="text-slate-600">Sunday: Closed</p>
+                                            <p className="text-slate-600">{SITE_CONFIG.officeHours.weekdays}</p>
+                                            <p className="text-slate-600">{SITE_CONFIG.officeHours.saturday}</p>
+                                            <p className="text-slate-600">{SITE_CONFIG.officeHours.sunday}</p>
                                         </div>
                                         <div>
                                             <h4 className="font-bold text-slate-900">Contact</h4>
-                                            <p className="text-green-600 font-bold">📞 +8801799586088</p>
-                                            <p className="text-blue-600 font-bold">📧 info@vizualgraphics.com</p>
+                                            <p className="text-green-600 font-bold">📞 {SITE_CONFIG.phone}</p>
+                                            <p className="text-blue-600 font-bold">📧 {SITE_CONFIG.email}</p>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <div className="rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-slate-50 via-slate-100 to-white border border-gray-100">
                                     <img
-                                        src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+                                        src={ASSETS.demo.office}
                                         alt="Office Building"
                                         className="w-full h-[300px] object-cover"
                                     />

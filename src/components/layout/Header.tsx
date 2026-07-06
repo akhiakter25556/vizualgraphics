@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Menu, X, ChevronDown, ChevronRight } from "lucide-react";
 import { NAV_ITEMS, IMAGE_EDITING_SERVICES, SITE_CONFIG } from "@/lib/constants";
+import { ASSETS } from "@/lib/assets";
 import { cn } from "../../lib/utils";
 
 export default function Header() {
@@ -35,7 +36,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Image
-              src="https://vizualgraphics.com/uploads/bzm-logo-white_tj9epf.webp"
+              src={ASSETS.logo}
               alt="Logo"
               width={48}
               height={48}

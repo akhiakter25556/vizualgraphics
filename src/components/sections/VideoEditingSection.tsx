@@ -10,32 +10,32 @@ const contentData = {
     icon: <Layout className="w-5 h-5" />,
     services: ["Background Removal", "Color Correction", "Clipping Path", "Image Resize", "Ghost Mannequin"],
     images: [
-      "https://vizualgraphics.com/uploads/h24-imgb12.webp",
-      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+      "/images/sections/video-thumb.webp",
+      "/images/hero-bg.jpg"
     ]
   },
   "EDITORIAL": {
     icon: <Camera className="w-5 h-5" />,
     services: ["High-end Retouching", "Skin Smoothing", "Frequency Separation", "Magazine Quality", "Color Grading"],
     images: [
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80",
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80"
+      "/images/hero-bg.jpg",
+      "/images/hero-bg.jpg"
     ]
   },
   "VIDEO": {
     icon: <Video className="w-5 h-5" />,
     services: ["Color Grading", "Motion Graphics", "Product Reels", "Transitions", "Sound Design"],
     images: [
-      "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=800&q=80",
-      "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&q=80"
+      "/images/hero-bg.jpg",
+      "/images/hero-bg.jpg"
     ]
   },
   "AI GENERATED": {
     icon: <Cpu className="w-5 h-5" />,
     services: ["AI Upscaling", "Background Synthesis", "Generative Fill", "Face Restoration", "Style Transfer"],
     images: [
-      "https://images.unsplash.com/photo-1675271591211-126ad94e495d?w=800&q=80",
-      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80"
+      "/images/hero-bg.jpg",
+      "/images/hero-bg.jpg"
     ]
   }
 };

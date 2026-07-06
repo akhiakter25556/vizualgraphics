@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { SITE_CONFIG } from "@/lib/constants";
+import { ASSETS } from "@/lib/assets";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -7,6 +9,14 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Visual Graphics - Professional Photo Editing & Design Services",
   description: "Professional photo editing, clipping path, logo design, and web design services for e-commerce and brand marketing.",
+  icons: { icon: "/favicon.svg" },
+  openGraph: {
+    title: "Visual Graphics - Professional Photo Editing & Design Services",
+    description: "Professional photo editing, clipping path, logo design, and web design services for e-commerce and brand marketing.",
+    url: SITE_CONFIG.url,
+    images: [{ url: SITE_CONFIG.ogImage, width: 1200, height: 630 }],
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -19,7 +29,7 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preload" href="https://vizualgraphics.com/storage/home/hero/JCI3E96TCq54fY1bLJoGyAJKSGB5NkVvBP5Zj9I7.mp4" as="video" type="video/mp4" />
+        <link rel="preload" href={ASSETS.heroVideo} as="video" type="video/mp4" />
       </head>
       <body className={inter.className}>
         <div id="loading-overlay" className="fixed inset-0 bg-white z-50 flex items-center justify-center">

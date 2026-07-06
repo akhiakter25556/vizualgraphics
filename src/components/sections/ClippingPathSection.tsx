@@ -156,7 +156,7 @@ export default function ClippingPathSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="Clipping Path Example"
               width={600}
               height={500}
@@ -263,37 +263,37 @@ export default function ClippingPathSection() {
             {[
               {
                 id: 1,
-                image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Product Clipping Path",
                 category: "Simple Path"
               },
               {
                 id: 2,
-                image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Shoe Clipping Path",
                 category: "Medium Path"
               },
               {
                 id: 3,
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Fashion Clipping Path",
                 category: "Complex Path"
               },
               {
                 id: 4,
-                image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Jewelry Clipping Path",
                 category: "Super Complex"
               },
               {
                 id: 5,
-                image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Electronics Path",
                 category: "Medium Path"
               },
               {
                 id: 6,
-                image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Multi-Product Path",
                 category: "Complex Path"
               }
@@ -365,7 +365,7 @@ export default function ClippingPathSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="When to Use Clipping Path"
               width={600}
               height={500}

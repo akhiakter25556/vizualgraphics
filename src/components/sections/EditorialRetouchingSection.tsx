@@ -80,7 +80,7 @@ export default function EditorialRetouchingSection() {
               className="relative"
             >
               <Image 
-                src="https://vizualgraphics.com/uploads/ecommerce-retouching-1.webp" 
+                src="/images/sections/ecommerce-retouching-1.webp" 
                 alt="Editorial Retouching Example"
                 width={628}
                 height={320}
@@ -170,7 +170,7 @@ export default function EditorialRetouchingSection() {
             className="relative"
           >
             <Image 
-              src="https://vizualgraphics.com/uploads/ecommerce-retouching-2.webp" 
+              src="/images/sections/ecommerce-retouching-2.webp" 
               alt="E-commerce Retouching"
               width={646}
               height={590}
@@ -277,7 +277,7 @@ export default function EditorialRetouchingSection() {
           
           <div className="relative">
             <Image 
-              src="https://vizualgraphics.com/uploads/picss.webp" 
+              src="/images/sections/picss.webp" 
               alt="E-commerce Photo Retouching"
               width={1481}
               height={650}
@@ -300,42 +300,42 @@ export default function EditorialRetouchingSection() {
             {[
               {
                 id: 1,
-                image: "https://vizualgraphics.com/uploads/before18.webp",
+                image: "/images/sections/before18.webp",
                 title: "Fashion Retouching",
                 category: "Premium",
                 desc: "High-end fashion photography retouching"
               },
               {
                 id: 2,
-                image: "https://vizualgraphics.com/uploads/before19.webp",
+                image: "/images/sections/before19.webp",
                 title: "Beauty Enhancement",
                 category: "Advanced",
                 desc: "Professional beauty and portrait retouching"
               },
               {
                 id: 3,
-                image: "https://vizualgraphics.com/uploads/before20.webp",
+                image: "/images/sections/before20.webp",
                 title: "Product Retouching",
                 category: "Standard",
                 desc: "E-commerce product image enhancement"
               },
               {
                 id: 4,
-                image: "https://vizualgraphics.com/uploads/before21.webp",
+                image: "/images/sections/before21.webp",
                 title: "Skin Retouching",
                 category: "Premium",
                 desc: "Natural skin enhancement and correction"
               },
               {
                 id: 5,
-                image: "https://vizualgraphics.com/uploads/before22.webp",
+                image: "/images/sections/before22.webp",
                 title: "Commercial Retouching",
                 category: "Advanced",
                 desc: "Commercial photography enhancement"
               },
               {
                 id: 6,
-                image: "https://vizualgraphics.com/uploads/before23.webp",
+                image: "/images/sections/before23.webp",
                 title: "Editorial Enhancement",
                 category: "Premium",
                 desc: "Magazine-quality editorial retouching"
@@ -408,7 +408,7 @@ export default function EditorialRetouchingSection() {
             className="relative"
           >
             <Image 
-              src="https://vizualgraphics.com/uploads/before24.webp" 
+              src="/images/sections/before24.webp" 
               alt="Best E-commerce Photo Editing"
               width={600}
               height={500}

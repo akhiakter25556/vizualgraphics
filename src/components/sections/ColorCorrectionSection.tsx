@@ -149,7 +149,7 @@ export default function ColorCorrectionSection() {
             className="relative"
           >
             <Image 
-              src="https://vizualgraphics.com/uploads/color-correction-1.webp" 
+              src="/images/sections/color-correction.webp" 
               alt="Color Correction Example"
               width={600}
               height={500}
@@ -292,37 +292,37 @@ export default function ColorCorrectionSection() {
             {[
               {
                 id: 1,
-                image: "https://vizualgraphics.com/uploads/girl.webp",
+                image: "/images/sections/girl.webp",
                 title: "Portrait Color Enhancement",
                 category: "Advanced"
               },
               {
                 id: 2,
-                image: "https://vizualgraphics.com/uploads/before14.webp",
+                image: "/images/sections/before14.webp",
                 title: "Fashion Color Grading",
                 category: "Premium"
               },
               {
                 id: 3,
-                image: "https://vizualgraphics.com/uploads/color-correction-1.webp",
+                image: "/images/sections/color-correction.webp",
                 title: "Product Color Correction",
                 category: "Basic"
               },
               {
                 id: 4,
-                image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Skin Tone Correction",
                 category: "Advanced"
               },
               {
                 id: 5,
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Artistic Color Grading",
                 category: "Premium"
               },
               {
                 id: 6,
-                image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Natural Enhancement",
                 category: "Basic"
               }
@@ -394,7 +394,7 @@ export default function ColorCorrectionSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="When to Use Color Correction"
               width={600}
               height={500}

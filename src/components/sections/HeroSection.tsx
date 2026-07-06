@@ -4,25 +4,29 @@ import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, ChevronLeft, ChevronRight, Play, Pause } from "lucide-react";
 import Link from "next/link";
+import { ASSETS } from "@/lib/assets";
 
 const SLIDES = [
   {
     title: "Visual Assets for E-Commerce",
     subtitle: "and Brand Marketing",
     description: "Best quality Image Editing, Video Editing & CGI.",
-    video: "https://vizualgraphics.com/storage/home/hero/JCI3E96TCq54fY1bLJoGyAJKSGB5NkVvBP5Zj9I7.mp4"
+    video: ASSETS.heroVideo,
+    poster: ASSETS.heroBg,
   },
   {
     title: "Professional Photo Editing",
     subtitle: "for Online Retailers",
     description: "Transform your product images with expert retouching.",
-    video: "https://vizualgraphics.com/storage/home/hero/JCI3E96TCq54fY1bLJoGyAJKSGB5NkVvBP5Zj9I7.mp4"
+    video: ASSETS.heroVideo,
+    poster: ASSETS.heroBg,
   },
   {
     title: "3D CGI & Animation",
     subtitle: "Bring Your Vision to Life",
     description: "Stunning 3D renders and animations for your brand.",
-    video: "https://vizualgraphics.com/storage/home/hero/JCI3E96TCq54fY1bLJoGyAJKSGB5NkVvBP5Zj9I7.mp4"
+    video: ASSETS.heroVideo,
+    poster: ASSETS.heroBg,
   }
 ];
 
@@ -95,6 +99,7 @@ export default function HeroSection() {
           playsInline
           preload="auto"
           className="w-full h-full object-cover"
+          poster={SLIDES[currentSlide].poster}
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
         >

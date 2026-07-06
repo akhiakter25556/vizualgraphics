@@ -1,5 +1,6 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { SITE_CONFIG } from "@/lib/constants";
 
 export default function PrivacyPage() {
   return (
@@ -45,8 +46,8 @@ export default function PrivacyPage() {
                 <h2 className="text-2xl font-bold mb-4">Contact Us</h2>
                 <p className="text-gray-700">
                   If you have any questions about this Privacy Policy, please contact us at{" "}
-                  <a href="mailto:info@vizualgraphics.com" className="text-yellow-500 hover:underline">
-                    info@vizualgraphics.com
+                  <a href={`mailto:${SITE_CONFIG.email}`} className="text-yellow-500 hover:underline">
+                    {SITE_CONFIG.email}
                   </a>
                 </p>
               </section>

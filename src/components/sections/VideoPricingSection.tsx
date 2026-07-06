@@ -445,7 +445,7 @@ export default function VideoEditingPricingPage() {
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
                 <img
-                  src="https://vizualgraphics.com/uploads/photographer.webp"
+                  src="/images/sections/photographer.webp"
                   alt="Photographer at work"
                   className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
                 />
@@ -488,7 +488,7 @@ export default function VideoEditingPricingPage() {
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl group">
                 <img
-                  src="https://vizualgraphics.com/uploads/model-smile.webp"
+                  src="/images/sections/model-smile.webp"
                   alt="Happy client"
                   className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
                 />
@@ -625,12 +625,7 @@ export default function VideoEditingPricingPage() {
         </div>
       </section>
 
-      {/* ===== BRANDS SECTION ===== */}
-
-
-// 3. Replace your existing Brands section with this:
-{/* ===== BRANDS SECTION (Infinite Scroll) ===== */}
-{/* 3. BRANDS SECTION (LEFT TO RIGHT SCROLL) */}
+      {/* Brands marquee */}
       <section className="py-20 bg-white border-y border-gray-100 overflow-hidden">
         <div className="container mx-auto px-6 mb-10 text-center">
           <p className="text-gray-400 uppercase tracking-widest text-xs font-bold">Trusted by global brands</p>
@@ -754,7 +749,7 @@ export default function VideoEditingPricingPage() {
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://vizualgraphics.com/uploads/f2.jpg"
+                  src="/images/sections/f2.jpg"
                   alt="Video editing workspace"
                   className="w-full h-[400px] object-cover"
                 />

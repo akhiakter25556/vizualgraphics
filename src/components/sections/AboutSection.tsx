@@ -14,6 +14,8 @@ import {
 } from "lucide-react";
 
 
+import { SITE_CONFIG } from "@/lib/constants";
+
 const AboutSection = () => {
   const [open, setOpen] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
@@ -114,7 +116,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
 
   {/* Background image */}
 <img
-  src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80"
+  src="/images/hero-bg.jpg"
   className="absolute inset-0 w-full h-full object-cover opacity-25"
   alt="bg"
 />
@@ -185,7 +187,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
         </div>
         <div>
           <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Email</p>
-          <p className="text-sm font-bold text-white">info@vizualgraphics.com</p>
+          <p className="text-sm font-bold text-white">{SITE_CONFIG.email}</p>
         </div>
       </div>
       <div className="flex items-center gap-4 group">
@@ -194,7 +196,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
         </div>
         <div>
           <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Phone</p>
-          <p className="text-sm font-bold text-white">+8801799586088</p>
+          <p className="text-sm font-bold text-white">{SITE_CONFIG.phone}</p>
         </div>
       </div>
       <div className="flex items-center gap-4 group">
@@ -299,7 +301,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
       </div>
       <p className="text-gray-500 max-w-sm text-sm leading-7 md:text-right">
         Fill out the form or email us at{" "}
-        <span className="text-yellow-500 font-bold">info@vizualgraphics.com</span>{" "}
+        <span className="text-yellow-500 font-bold">{SITE_CONFIG.email}</span>{" "}
         and we'll get back to you straight away.
       </p>
     </div>
@@ -324,7 +326,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
           <Phone size={16} className="text-yellow-500 group-hover:text-black transition-colors" />
         </div>
         <p className="text-[9px] font-black text-gray-400 uppercase tracking-[4px] mb-2">Call Us</p>
-        <p className="text-yellow-500 font-black text-xl tracking-tight">+8801799586088</p>
+        <p className="text-yellow-500 font-black text-xl tracking-tight">{SITE_CONFIG.phone}</p>
         <p className="text-gray-400 text-xs mt-1 font-bold">Available 24/7</p>
       </div>
 
@@ -334,7 +336,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
           <Mail size={16} className="text-yellow-500 group-hover:text-black transition-colors" />
         </div>
         <p className="text-[9px] font-black text-gray-400 uppercase tracking-[4px] mb-2">Email</p>
-        <p className="text-gray-800 font-bold text-sm">info@vizualgraphics.com</p>
+        <p className="text-gray-800 font-bold text-sm">{SITE_CONFIG.email}</p>
         <p className="text-gray-400 text-xs mt-1 font-bold">Reply within 24hrs</p>
       </div>
 
@@ -549,7 +551,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
             </div>
           </div>
           <div className="relative">
-             <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Work" className="rounded-3xl grayscale hover:grayscale-0 transition-all duration-700" />
+             <img src="/images/hero-bg.jpg" alt="Work" className="rounded-3xl grayscale hover:grayscale-0 transition-all duration-700" />
           </div>
         </div>
       </section>
@@ -601,7 +603,7 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
         <div className="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-16 items-center">
            <motion.div {...fadeInUp} className="order-2 lg:order-1">
              <img 
-               src="https://vizualgraphics.com/uploads/friends.webp" 
+               src="/images/sections/friends.webp" 
                alt="Global Brands Closer" 
                className="rounded-[40px] shadow-2xl w-full object-cover h-[500px]" 
              />
@@ -644,9 +646,9 @@ const brandNames = ["ASICS", "ACCENTURE", "ALDO", "PACSUN", "BESTSELLER", "NIKE"
           <h2 className="text-5xl font-black mb-16 uppercase italic">Meet Our <span className="text-yellow-500 underline">Amazing Team</span></h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             {[
-              { role: "Creative Director", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" },
-              { role: "VFX Specialist", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" },
-              { role: "Lead Editor", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" }
+              { role: "Creative Director", img: "/images/hero-bg.jpg" },
+              { role: "VFX Specialist", img: "/images/hero-bg.jpg" },
+              { role: "Lead Editor", img: "/images/hero-bg.jpg" }
             ].map((member, i) => (
               <motion.div key={i} {...fadeInUp} transition={{ delay: i * 0.1 }}>
                 <div className="h-[400px] bg-gray-100 rounded-[40px] mb-6 overflow-hidden group">

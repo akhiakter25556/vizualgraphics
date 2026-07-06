@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { FaFacebookF,  FaLinkedinIn } from "react-icons/fa";
 import { SITE_CONFIG, NAV_ITEMS } from "../../lib/constants";
+import { ASSETS } from "../../lib/assets";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { FaInstagram } from "react-icons/fa";
 import { sendEmail } from "../../lib/emailjs";
@@ -52,7 +53,7 @@ export default function Footer() {
           <div className="space-y-5">
             <div className="flex items-center space-x-3">
               <Image
-                src="https://vizualgraphics.com/uploads/bzm-logo-white_tj9epf.webp"
+                src={ASSETS.logo}
                 alt="Logo"
                 width={120}
                 height={50}
@@ -127,7 +128,7 @@ export default function Footer() {
               </li>
 
               <li>
-                <Link href="/services/video-editing" className="text-gray-400 hover:text-yellow-500 transition">
+                <Link href="/video-pricing" className="text-gray-400 hover:text-yellow-500 transition">
                   Video Editing
                 </Link>
               </li>

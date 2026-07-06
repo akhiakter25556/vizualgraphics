@@ -149,7 +149,7 @@ export default function BackgroundRemoveSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="Background Removal Example"
               width={600}
               height={500}
@@ -256,32 +256,32 @@ export default function BackgroundRemoveSection() {
             {[
               {
                 id: 1,
-                image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Product Background Remove"
               },
               {
                 id: 2,
-                image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Fashion Background Remove"
               },
               {
                 id: 3,
-                image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Jewelry Background Remove"
               },
               {
                 id: 4,
-                image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Shoe Background Remove"
               },
               {
                 id: 5,
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Apparel Background Remove"
               },
               {
                 id: 6,
-                image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Electronics Background Remove"
               }
             ].map((item, i) => (
@@ -349,7 +349,7 @@ export default function BackgroundRemoveSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="High Quality Results"
               width={600}
               height={500}

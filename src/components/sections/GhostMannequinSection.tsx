@@ -149,7 +149,7 @@ export default function GhostMannequinSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="Ghost Mannequin Example"
               width={600}
               height={500}
@@ -296,37 +296,37 @@ export default function GhostMannequinSection() {
             {[
               {
                 id: 1,
-                image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Dress Ghost Effect",
                 category: "Basic"
               },
               {
                 id: 2,
-                image: "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Shirt Ghost Mannequin",
                 category: "Advanced"
               },
               {
                 id: 3,
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Jacket Ghost Effect",
                 category: "Premium"
               },
               {
                 id: 4,
-                image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Blouse Ghost Mannequin",
                 category: "Advanced"
               },
               {
                 id: 5,
-                image: "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Coat Ghost Effect",
                 category: "Premium"
               },
               {
                 id: 6,
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop&q=80",
+                image: "/images/hero-bg.jpg",
                 title: "Sweater Ghost Mannequin",
                 category: "Basic"
               }
@@ -398,7 +398,7 @@ export default function GhostMannequinSection() {
             className="relative"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&h=500&fit=crop&q=80" 
+              src="/images/hero-bg.jpg" 
               alt="When to Use Ghost Mannequin"
               width={600}
               height={500}

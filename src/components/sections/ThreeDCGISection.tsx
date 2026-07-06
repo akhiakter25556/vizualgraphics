@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight, MapPin, Clock, Zap, Play, Star, Users, Award, CheckCircle } from "lucide-react";
-import { FaFacebook, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { SITE_CONFIG } from "@/lib/constants";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 50 },
@@ -108,7 +108,7 @@ const ThreeDCGISection = () => {
             className="relative"
           >
             <img 
-              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=800" 
+              src="/images/hero-bg.jpg" 
               className="rounded-3xl shadow-2xl w-full h-[500px] object-cover"
               alt="3D Design Process"
             />
@@ -246,7 +246,7 @@ const ThreeDCGISection = () => {
                   }}
                 >
                   {/* Try multiple video sources */}
-                  <source src="https://vizualgraphics.com/uploads/beauty-products_binnzv.mp4" type="video/mp4" />
+                  <source src="/images/hero/hero-video.mp4" type="video/mp4" />
                   <source src="/uploads/beauty-products_binnzv.mp4" type="video/mp4" />
                   <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4" />
                 </video>
@@ -525,7 +525,7 @@ const ThreeDCGISection = () => {
                 <FaLinkedin className="hover:text-yellow-400 cursor-pointer transition-colors" size={24} />
                 <FaInstagram className="hover:text-yellow-400 cursor-pointer transition-colors" size={24} />
               </div>
-              <p className="text-gray-400">info@vizualgraphics.com</p>
+              <p className="text-gray-400">{SITE_CONFIG.email}</p>
             </div>
           </div>
           

@@ -22,7 +22,7 @@ export default function DigitalTwinsSection() {
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <div className="relative w-full h-full">
                 <Image
-                  src="https://picsum.photos/seed/fashion-model-woman/300/400?random=10"
+                  src="/images/hero-bg.jpg"
                   alt="Fashion Model"
                   fill
                   className="object-cover"
@@ -43,7 +43,7 @@ export default function DigitalTwinsSection() {
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <div className="relative w-full h-full">
                 <Image
-                  src="https://picsum.photos/seed/business-professional-man/300/400?random=20"
+                  src="/images/hero-bg.jpg"
                   alt="Business Professional"
                   fill
                   className="object-cover"
@@ -64,7 +64,7 @@ export default function DigitalTwinsSection() {
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <div className="relative w-full h-full">
                 <Image
-                  src="https://picsum.photos/seed/creative-artist-woman/300/400?random=30"
+                  src="/images/hero-bg.jpg"
                   alt="Creative Artist"
                   fill
                   className="object-cover"

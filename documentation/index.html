@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VizualGraphics — Installation Guide</title>
+  <style>
+    :root { --accent: #eab308; --text: #1f2937; --muted: #6b7280; --bg: #f9fafb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); line-height: 1.7; background: var(--bg); }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    h1 span { color: var(--accent); }
+    .subtitle { color: var(--muted); margin-bottom: 40px; }
+    h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+    h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+    p, li { margin-bottom: 10px; }
+    ul, ol { padding-left: 24px; margin-bottom: 16px; }
+    code { background: #e5e7eb; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    pre { background: #111827; color: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin: 12px 0 20px; font-size: 0.88em; line-height: 1.6; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95em; }
+    th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; }
+    th { background: #fef3c7; }
+    .note { background: #fffbeb; border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+    .support { background: #111827; color: #f9fafb; padding: 24px; border-radius: 12px; margin-top: 40px; }
+    .support a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Vizual<span>Graphics</span> Template</h1>
+    <p class="subtitle">Installation &amp; Customization Guide — Version 1.0.0</p>
+
+    <h2>1. Requirements</h2>
+    <ul>
+      <li><strong>Node.js</strong> 18.17 or later (<a href="https://nodejs.org">nodejs.org</a>)</li>
+      <li><strong>npm</strong> 9+ (included with Node.js)</li>
+      <li>A code editor (VS Code recommended)</li>
+      <li>EmailJS account (free) for contact forms — <a href="https://www.emailjs.com">emailjs.com</a></li>
+    </ul>
+
+    <h2>2. Quick Start</h2>
+    <pre># Step 1: Extract the ZIP and open the folder
+cd vizualgraphics
+
+# Step 2: Install dependencies
+npm install
+
+# Step 3: Create environment file
+cp .env.example .env.local
+
+# Step 4: Start development server
+npm run dev</pre>
+    <p>Open <code>http://localhost:3000</code> in your browser.</p>
+
+    <h2>3. EmailJS Setup (Contact Form)</h2>
+    <ol>
+      <li>Sign up at <a href="https://www.emailjs.com">emailjs.com</a></li>
+      <li>Create an <strong>Email Service</strong> (Gmail, Outlook, etc.)</li>
+      <li>Create an <strong>Email Template</strong> with variables: <code>{{from_name}}</code>, <code>{{from_email}}</code>, <code>{{message}}</code></li>
+      <li>Copy your Service ID, Template ID, and Public Key into <code>.env.local</code>:</li>
+    </ol>
+    <pre>NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key</pre>
+    <div class="note">Restart the dev server after editing <code>.env.local</code>.</div>
+
+    <h2>4. Site Configuration</h2>
+    <p>Edit <code>src/lib/constants.ts</code> to customize:</p>
+    <table>
+      <tr><th>Setting</th><th>Location</th></tr>
+      <tr><td>Site name, email, phone, address</td><td><code>SITE_CONFIG</code></td></tr>
+      <tr><td>Social media links</td><td><code>SITE_CONFIG.links</code></td></tr>
+      <tr><td>Navigation menu</td><td><code>NAV_ITEMS</code></td></tr>
+      <tr><td>Services list</td><td><code>SERVICES</code></td></tr>
+      <tr><td>Portfolio items</td><td><code>PORTFOLIO</code></td></tr>
+      <tr><td>Testimonials</td><td><code>TESTIMONIALS</code></td></tr>
+      <tr><td>Pricing plans</td><td><code>PRICING_PLANS</code></td></tr>
+    </table>
+
+    <h2>5. Replace Images &amp; Logo</h2>
+    <p>All demo assets are in <code>public/images/</code>. Replace files keeping the same filenames, or update paths in <code>src/lib/assets.ts</code>.</p>
+    <table>
+      <tr><th>File</th><th>Purpose</th></tr>
+      <tr><td><code>public/images/logo.webp</code></td><td>Header &amp; footer logo</td></tr>
+      <tr><td><code>public/images/hero/hero-video.mp4</code></td><td>Homepage hero background video</td></tr>
+      <tr><td><code>public/images/og-image.jpg</code></td><td>Social media share image</td></tr>
+      <tr><td><code>public/images/portfolio/</code></td><td>Portfolio gallery images</td></tr>
+    </table>
+
+    <h2>6. Production Build</h2>
+    <pre>npm run build
+npm start</pre>
+    <p>Deploy to <strong>Vercel</strong>, <strong>Netlify</strong>, or any Node.js host. Set environment variables in your hosting dashboard.</p>
+
+    <h2>7. Folder Structure</h2>
+    <pre>src/
+├── app/           → Pages (Next.js App Router)
+├── components/    → UI components
+│   ├── layout/    → Header, Footer
+│   └── sections/  → Page sections
+├── hooks/         → Custom React hooks
+├── lib/           → constants.ts, assets.ts, emailjs.ts
+public/
+└── images/        → All static images &amp; videos
+documentation/     → This guide</pre>
+
+    <h2>8. Pages Included</h2>
+    <p>26 routes: Home, About, Portfolio, Blog, Career, Contact, Privacy, Terms, 10 service pages, 3 pricing pages, plus redirects.</p>
+
+    <h2>9. Troubleshooting</h2>
+    <h3>Contact form not sending</h3>
+    <p>Verify EmailJS keys in <code>.env.local</code> and that template variables match <code>src/lib/emailjs.ts</code>.</p>
+    <h3>Images not loading</h3>
+    <p>Check file exists in <code>public/images/</code>. Paths start with <code>/images/...</code> (no <code>public</code> prefix).</p>
+    <h3>Build errors</h3>
+    <p>Delete <code>.next</code> folder and <code>node_modules</code>, then run <code>npm install</code> and <code>npm run build</code> again.</p>
+
+    <div class="support">
+      <h2 style="border:none;color:#fff;margin-top:0;">Support</h2>
+      <p><strong>Email:</strong> <a href="mailto:support@yourthemedomain.com">support@yourthemedomain.com</a></p>
+      <p><strong>Response time:</strong> Within 24–48 business hours (Monday–Friday)</p>
+      <p>Please include your purchase code, Node.js version, and a description of the issue.</p>
+    </div>
+  </div>
+</body>
+</html>

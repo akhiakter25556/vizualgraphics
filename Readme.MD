@@ -1,65 +1,96 @@
-# 🎨 VizualGraphics
+# VizualGraphics — Creative Digital Agency Template
 
-A modern, responsive web application for showcasing creative graphic design work and visual content.
+A modern **Next.js 16** website template for photo editing, e-commerce retouching, video production, and 3D/CGI service businesses.
 
-## 🔗 Live Demo
-👉 [https://vizualgraphics.vercel.app/](https://vizualgraphics.vercel.app/)
+**Live Demo:** [vizualgraphics.vercel.app](https://vizualgraphics.vercel.app/)
 
-## 📸 Screenshot
-> Add a screenshot of your project here
+---
 
-## 🛠 Technologies Used
-- **React.js** — Frontend framework
-- **Tailwind CSS** — Styling
-- **Framer Motion** — Animations
-- **Vite** — Build tool
-- **Vercel** — Deployment
+## ThemeForest Status
 
-## ✨ Core Features
-- 🎨 Beautiful visual gallery showcase
-- 📱 Fully responsive design for all devices
-- ⚡ Fast loading with optimized assets
-- 🌙 Smooth animations and transitions
-- 🖼️ Interactive image/design previews
+| Requirement | Status |
+|---|---|
+| Installation Guide (HTML) | ✅ `documentation/index.html` |
+| Demo Screenshots guide | ✅ `documentation/screenshots/README.md` |
+| Favicon & OG Image | ✅ `public/favicon.svg` + `public/images/og-image.jpg` |
+| Changelog | ✅ `CHANGELOG.md` |
+| Support Email & Response Time | ✅ In docs + `SITE_CONFIG.supportEmail` |
+| Local bundled assets | ✅ `public/images/` (replace with your own) |
+| Placeholder contact info | ✅ `src/lib/constants.ts` → `SITE_CONFIG` |
+| ZIP packaging guide | ✅ `documentation/PACKAGING.md` |
+| Unused packages removed | ✅ `gray-matter`, `next-mdx-remote` |
+| ESLint clean | ✅ 0 errors (warnings only) |
+| Custom 404 page | ✅ `src/app/not-found.tsx` |
 
-## 📦 Dependencies
-```json
-{
-  "react": "^18.x",
-  "react-dom": "^18.x",
-  "tailwindcss": "^3.x",
-  "framer-motion": "^10.x",
-  "vite": "^5.x"
-}
-```
+### Still needed before submission (manual)
 
-## 🚀 Run Locally
+- **Actual screenshot PNG files** — capture from `npm run dev` (see `documentation/screenshots/README.md`)
+- **Replace demo images** in `public/images/` with your high-quality portfolio assets
+- **Add a real hero video** at `public/images/hero/hero-video.mp4` (currently placeholder)
+- **Set your support email** in `SITE_CONFIG.supportEmail` and `documentation/index.html`
+- **Browser & Lighthouse testing** on Chrome, Firefox, Safari, mobile
 
-**Step 1:** Clone the repository
-```bash
-git clone https://github.com/ruhi-akhi/vizualgraphics.git
-```
+---
 
-**Step 2:** Go into the project folder
-```bash
-cd vizualgraphics
-```
+## Tech Stack
 
-**Step 3:** Install dependencies
+| Technology | Purpose |
+|---|---|
+| Next.js 16 (App Router) | Framework & routing |
+| React 19 | UI |
+| TypeScript | Type safety |
+| Tailwind CSS 4 | Styling |
+| Framer Motion | Animations |
+| EmailJS | Contact & newsletter forms |
+
+---
+
+## Quick Start
+
 ```bash
 npm install
-```
-
-**Step 4:** Start the development server
-```bash
+cp .env.example .env.local   # add EmailJS keys
 npm run dev
 ```
 
-**Step 5:** Open in browser
-```
-http://localhost:5173
+Open [http://localhost:3000](http://localhost:3000)
+
+### Production Build
+
+```bash
+npm run build
+npm start
 ```
 
-## 🌐 Resources
-- 🔴 Live Site: [https://vizualgraphics.vercel.app/](https://vizualgraphics.vercel.app/)
-- 📁 GitHub Repo: [https://github.com/ruhi-akhi/vizualgraphics](https://github.com/ruhi-akhi/vizualgraphics)
+---
+
+## Configuration
+
+| What to change | File |
+|---|---|
+| Site name, email, phone, address | `src/lib/constants.ts` → `SITE_CONFIG` |
+| Image & video paths | `src/lib/assets.ts` + `public/images/` |
+| EmailJS keys | `.env.local` |
+| Navigation & content data | `src/lib/constants.ts` |
+
+---
+
+## Documentation
+
+- **Installation guide:** `documentation/index.html` (open in browser)
+- **ZIP packaging:** `documentation/PACKAGING.md`
+- **Changelog:** `CHANGELOG.md`
+- **Screenshot guide:** `documentation/screenshots/README.md`
+
+---
+
+## Support
+
+- **Email:** support@yourthemedomain.com
+- **Response time:** 24–48 business hours (Mon–Fri)
+
+---
+
+## License
+
+Regular ThemeForest license for single end product. Extended license required for multiple end products.

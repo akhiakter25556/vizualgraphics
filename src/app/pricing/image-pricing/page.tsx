@@ -17,7 +17,7 @@ export default function ImagePricingPage() {
         <section className="relative bg-gray-900 text-white overflow-hidden">
           <div className="absolute inset-0">
             <Image
-              src="https://vizualgraphics.com/uploads/image-editing-pricing_2_r6bake.webp"
+              src="/images/sections/image-editing-pricing.webp"
               alt="Image Editing Pricing"
               fill
               className="object-cover opacity-80"
@@ -205,7 +205,7 @@ export default function ImagePricingPage() {
               
               <div className="relative">
                 <Image
-                  src="https://vizualgraphics.com/uploads/solution-partner-banner_f6gxn0.webp"
+                  src="/images/sections/solution-partner.webp"
                   alt="Solution Partner"
                   width={720}
                   height={500}
@@ -285,7 +285,7 @@ export default function ImagePricingPage() {
               
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop&q=80"
+                  src="/images/hero-bg.jpg"
                   alt="Start Project"
                   width={600}
                   height={400}

@@ -26,7 +26,43 @@ const STATS = [
     label: "Images Edited",
     description: "Professional photo editing"
   }
-];
+] as const;
+
+type Stat = (typeof STATS)[number];
+
+function StatCard({
+  stat,
+  index,
+  isVisible,
+}: {
+  stat: Stat;
+  index: number;
+  isVisible: boolean;
+}) {
+  const count = useCounter({
+    end: stat.number,
+    duration: 2000,
+    isVisible,
+  });
+
+  return (
+    <motion.div
+      className="text-center group"
+      initial={{ opacity: 0, y: 30 }}
+      animate={isVisible ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: 0.8, delay: index * 0.1 }}
+    >
+      <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 border border-white/10">
+        <div className="text-4xl md:text-5xl font-bold text-yellow-500 mb-2">
+          {count}
+          {stat.suffix}
+        </div>
+        <h3 className="text-xl font-semibold mb-2 text-white">{stat.label}</h3>
+        <p className="text-gray-400 text-sm">{stat.description}</p>
+      </div>
+    </motion.div>
+  );
+}
 
 export default function StatsSection() {
   const { ref, isVisible } = useScrollAnimation();
@@ -50,46 +86,15 @@ export default function StatsSection() {
             Years of <span className="text-yellow-500">Experience</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-            Our track record speaks for itself. Here's what we've accomplished together with our clients.
+            Our track record speaks for itself. Here&apos;s what we&apos;ve accomplished together with our clients.
           </p>
         </motion.div>
 
         {/* Stats Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {STATS.map((stat, index) => {
-            const count = useCounter({
-              end: stat.number,
-              duration: 2000,
-              isVisible
-            });
-
-            return (
-              <motion.div
-                key={stat.id}
-                className="text-center group"
-                initial={{ opacity: 0, y: 30 }}
-                animate={isVisible ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.8, delay: index * 0.1 }}
-              >
-                <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 border border-white/10">
-                  {/* Number */}
-                  <div className="text-4xl md:text-5xl font-bold text-yellow-500 mb-2">
-                    {count}{stat.suffix}
-                  </div>
-                  
-                  {/* Label */}
-                  <h3 className="text-xl font-semibold mb-2 text-white">
-                    {stat.label}
-                  </h3>
-                  
-                  {/* Description */}
-                  <p className="text-gray-400 text-sm">
-                    {stat.description}
-                  </p>
-                </div>
-              </motion.div>
-            );
-          })}
+          {STATS.map((stat, index) => (
+            <StatCard key={stat.id} stat={stat} index={index} isVisible={isVisible} />
+          ))}
         </div>
 
         {/* Bottom CTA */}

@@ -9,7 +9,7 @@ const TESTIMONIALS = [
     id: 1,
     name: "Sarah Johnson",
     company: "E-commerce Store Owner",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face",
+    image: "/images/hero-bg.jpg",
     rating: 5,
     text: "Vizual Graphics transformed our product photos completely. Sales increased by 40% after using their services. The quality is outstanding and turnaround time is incredible."
   },
@@ -17,7 +17,7 @@ const TESTIMONIALS = [
     id: 2,
     name: "Michael Chen",
     company: "Fashion Brand Director",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
+    image: "/images/hero-bg.jpg",
     rating: 5,
     text: "Working with Vizual Graphics has been a game-changer for our brand. Their attention to detail and creative vision helped us stand out in a competitive market."
   },
@@ -25,7 +25,7 @@ const TESTIMONIALS = [
     id: 3,
     name: "Emily Rodriguez",
     company: "Marketing Manager",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face",
+    image: "/images/hero-bg.jpg",
     rating: 5,
     text: "The team delivers consistently high-quality work. From photo editing to video production, they handle everything with professionalism and creativity."
   },
@@ -33,7 +33,7 @@ const TESTIMONIALS = [
     id: 4,
     name: "David Thompson",
     company: "Startup Founder",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face",
+    image: "/images/hero-bg.jpg",
     rating: 5,
     text: "As a startup, we needed cost-effective yet professional visual content. Vizual Graphics exceeded our expectations and helped establish our brand identity."
   }
@@ -56,7 +56,7 @@ export default function TestimonialsSection() {
             What Our <span className="text-yellow-500">Clients Say</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Don't just take our word for it. Here's what our satisfied clients have to say about our services.
+            Don&apos;t just take our word for it. Here&apos;s what our satisfied clients have to say about our services.
           </p>
         </motion.div>
 
@@ -84,7 +84,7 @@ export default function TestimonialsSection() {
 
               {/* Testimonial Text */}
               <p className="text-gray-700 text-lg leading-relaxed mb-6 italic">
-                "{testimonial.text}"
+                &ldquo;{testimonial.text}&rdquo;
               </p>
 
               {/* Client Info */}
